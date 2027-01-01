@@ -17,7 +17,7 @@ export default function Home() {
       <section className="max-w-5xl mx-auto grid gap-4 md:grid-cols-2">
         {houses.map((house) => (
           <div key={house.id} className="bg-white p-5 rounded-2xl shadow">
-            <p className="text-sm text-green-700 font-semibold">{house.type}</p>
+            <p className="text-sm text-blue-700 font-semibold">{house.type}</p>
             <h2 className="text-xl font-bold mt-1">{house.title}</h2>
             <p className="text-gray-600">{house.area} • {house.beds} bed</p>
             <p className="text-2xl font-bold mt-4">K{house.price.toLocaleString()}<span className="text-sm font-normal">/month</span></p>
